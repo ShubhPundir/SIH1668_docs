@@ -1,0 +1,77 @@
+CONTENT for PPT
+
+SLIDE 2: IDEA TITLE
+
+Problem Statement: Develop a web-based application that detects and alerts users when PII(Personally Identifiable Information) related to government-issued documents(e.g., Aadhaar card, PAN, Driving License) is embedded in uploaded documents or provided data.
+
+
+APPLICATIONS:
+Reduces Risk of Privacy Breaches and Identity Theft 
+Alert system for Inadvertent inclusion of PII
+Increase User Awareness and Control
+Need for Real time Detection and Response
+Necessity of Redaction/Masking Tools
+
+
+SOLUTIONS: 
+Versatile data sourcing format of documents(text + images) that are processed using OCR
+Implement real-time detection and alert system using Blockchain Audit Trails  TAMPER PROOF data
+Check inclusion of PII using NER
+Built in tools allowing the user to mask/redact and encrypt the original document to safeguard user privacy
+Automated intelligent decisions to check the necessity of PII
+Multi-level encryption access for monitoring via Smart Contracts
+
+
+PII fields:
+no change
+
+--------------------------------------------------------------------------
+SLIDE 4: FEASIBILITY AND VIABILITY
+
+TECHNICAL FEASIBILITY:
+Using state of the art NER and OCR models of spaCy3 and Google Tesseract
+Customization and adaptability of region/task/domain specific PII fields
+
+
+
+
+
+LEGAL AND REGULATIONS FEASIBILITY:
+1. DPDPA regulations:
+	Explicit consent to sensitive data
+	Purpose Limitation with PII --> cannot process data beyond necessities
+	Modification + Monitoring + Withdraw rights 
+	Data Breach Alerts with remedies --> <HAVE TO WORK ON THIS>
+	Grievance Redressal 
+
+2. DPDPA improvements:
+	Strengthen purpose limitation
+	Transparent and Independent website to increase user assurance
+	Grievance Redressal 
+
+
+
+
+
+---------------------------------------------------------------------------
+
+SLIDE 5: IMPACT AND BENEFITS
+
+IMPACTS:
+Streamlines data protection in processing workflows, manual intervention and data quality
+As DPDPA states
+<Add information of Monitoring system>
+
+
+UNIQUE SELLING POINTS:
+Standalone application enhancing security
+Custom Fine Tuning on NER and OCR trained model
+Real time monitoring and detection
+// Support of various document formats (DOCX, PDF, RTF, TXT)
+Public Domain Availability
+DigiLocker integration
+Use of UIDAI API to provide a temporary alternate VID(Virtual ID) for e-KYC and authentication purposes 
+User Education + Training + FAQs + Blogs
+Available for 34 native Indian languages
+Browser plugin and extension support
+Library packaging + API

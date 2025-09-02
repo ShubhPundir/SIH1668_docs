@@ -1,0 +1,29 @@
+NOTES for SIH PPT
+1. CHANGE Problems of slide-1 to Applications // done
+2.  Add (alert system for inclusion of inadvertent PII) to applications // done
+3. CHANGE "personal data" to "user privacy" // done
+5. PORBLEM STATEMENT: "A web-based application providing data protection, risk-mitigation,..." // done
+
+Questions
+1. Handle unstructured data in memory (@Soham)
+2. Storing unstructured data // we are not storing unstructured data, NER model output structured data of form 
+{<PII CLASS>,<start index>,<end index>, <PII FIELD>} @NILESH --> JSON
+STRUCTURED DATA is stored TEMPORARILY
+
+
+
+Additions of ideas in ppt
+1. Add blockchain support //SHUBH // KINDA DONE
+2. Encryption technologies and their implementation //SHUBH // PENDING
+3. Find has OCR been replaced? Updated technologies for OCR or its alternatives // SHUBH // PENDING
+4. How we are automating the 'Intelligent decision making' on both structured and unstructured data //SHUBH
+
+5. BOX points in slide 1 for monitoring systems // NILESH + SOHAM
+6. Add a zero level data diagram(@Soham) // PENDING
+7. Use design aspects of 'MeitY', 'cybersecurity' and 'blockchain' // SOHAM
+8. Grievance redressal system // NILESH --> WOKRFLOW and 
+9. Notification of privacy breach or access of user data(covered in monitoring system workflow) (@Nilesh)
+
+10. Design methods and web-page UI of cybercrime.gov.in
+11. Add (User Education), (User Training), (FAQs) and (Blogs) in USPs // SHUBH // done 
+12. Add (difference between DPDPA vs other countries data laws) which our application solves and helps --> in IMPACT // SHUBH // DONE

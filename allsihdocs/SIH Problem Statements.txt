@@ -1,0 +1,18 @@
+SIH Problem Statements
+
+AGRICULTURE
+1. AI-Driven Crop Disease Prediction and Management System [1638]
+2. Development of AI-ML based models for predicting prices of agri-horticultural commodities such as pulses and vegetable (onion, potato, onion) [1647]  
+3. Farmers Disease Diagnostic/Reporting Portal - Mobile Portal Al Based [1673]
+
+CYBER SECURITY
+4. Creating an application to identify the presence of government issued personally identifiable information (PII) embedded in documents and data, inadvertently or otherwise. [1668]
+5. Software solutions to identify users behind Telegram, WhatsApp and Instagram based drug trafficking. [1674]
+6. Identification of algorithm from the given dataset using AI/ML Techniques. [1681]
+
+Clean and Green Technology
+7. Downscaling of Satellite based air quality map using AI/ML [1734] 
+
+HERITAGE and INNOVATION
+8. Ideas that showcase the rich cultural heritage and traditions of India [1598]
+
